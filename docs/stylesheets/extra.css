@@ -1,0 +1,18 @@
+/* Breite Tabellen bleiben lesbar und können horizontal gescrollt werden. */
+.md-typeset__scrollwrap {
+  width: 100%;
+  overflow-x: auto;
+  padding-bottom: 0.6rem;
+}
+
+.md-typeset table:not([class]) {
+  display: table;
+  width: 100%;
+  min-width: 56rem;
+  white-space: normal;
+}
+
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td {
+  vertical-align: middle;
+}
