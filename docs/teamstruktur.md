@@ -2,13 +2,14 @@
 
 
 ## INHABER
-| :--- | :--- || :--- | :--- |
-| Inhaber | Happy | | Inhaber | Samy |
+| **Position** | **Name** | &nbsp; | **Position** | **Name** |
+| :--- | :--- | :---: | :--- | :--- |
+| Inhaber | Happy | &nbsp; | Inhaber | Samy |
 
 
 ## PROJEKTLEITUNG
 | **Position** | **Name** | &nbsp; | **Position** | **Name** |
-| :--- | :--- || :--- | :--- || :--- |
+| :--- | :--- | :---: | :--- | :--- |
 | Projektleiter | MeisterStefan | &nbsp; | Stellvertretender Projektleiter | _Frei_ |
 
 
