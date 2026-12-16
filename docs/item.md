@@ -1,32 +1,33 @@
-# Items
+# Tastenübersicht
 
-Nur für Skriptfunktionen konfigurierte Items; Shop-Sortimente sind ausgeschlossen.
+| **Skript** | **Taste** | **Hash** | **Beschreibung** | **Quelle** |
+| :---: | :---: | :---: | --- | :---: |
+| mst_bin | G | 0x760a9c6f | Durchsucht eine Mülltonne. | config.lua |
+|  |  |  |  |  |
+| mst_crafting | G | 0x760a9c6f | Öffnet oder benutzt eine Craftingstation. | config.lua |
+|  |  |  |  |  |
+| mst_drugdealer | G | 0x760a9c6f | Spricht einen Drogenhändler an. | config.lua |
+|  |  |  |  |  |
+| mst_ffa | G | 0x760a9c6f | Öffnet das FFA-Menü am Eingang. | config.lua |
+|  |  |  |  |  |
+| mst_madamnazar | G | 0x760a9c6f | Öffnet den Kaufdialog bei Madam Nazar. | config.lua |
+| mst_madamnazar | F | 0xb2f377e8 | Kauft dauerhafte Standortinformationen. | config.lua |
+| mst_madamnazar | G | 0x760a9c6f | Kauft eine Standortinformation. | config.lua |
+| mst_madamnazar | F | 0xb2f377e8 | Öffnet den Verkaufsdialog bei Madam Nazar. | config.lua |
+|  |  |  |  |  |
+| mst_pinboard | G | 0x760a9c6f | Öffnet das Schwarze Brett. | config.lua |
+| mst_secretdoors | G | 0x760a9c6f | Benutzt Geheimtüren und Keller. | config.lua |
+|  |  |  |  |  |
+| mst_shop | G | 0x760a9c6f | Öffnet den Shop. | config.lua |
+| mst_shop | F | 0xb2f377e8 | Öffnet den Verkauf. | config.lua |
+|  |  |  |  |  |
+| mst_telegram | G | 0x760a9c6f | Öffnet die Telegrammstation. | config.lua |
+|  |  |  |  |  |
+| mst_water | G | 0x760a9c6f | Trinkt direkt an einer Wasserquelle. | config.lua |
+| mst_water | B | 0xd3ecf82f | Füllt eine leere Flasche. | config.lua |
+| mst_water | E | 0xcefd9220 | Füllt einen leeren Eimer. | config.lua |
+| mst_water | R | 0x27d1c284 | Füllt die Feldflasche. | config.lua |
+| mst_water | L | 0x80f28e95 | Füllt einen Eimer mit Flussschlamm. | config.lua |
+| mst_water | F | 0xb2f377e8 | Wäscht sich an einer Wasserquelle. | config.lua |
 
-| **Skript** | **Item** | **Config-Wert** | **Quelle** |
-| :---: | :---: | :---: | :---: |
-| mst_doorlocks | dietrich | lockpickitem | config.lua:26 |
-| mst_goldpanning | mst_goldpanning | item | config.lua:46 |
-| mst_goldpanning | mst_goldpanning | item | config.lua:50 |
-| mst_madamnazar | #2f1a0b | itemPrice | config.lua:27 |
-| mst_mapcolors | Red | REGION_SCM_BRAITHWAITEMANOR | config.lua:32 |
-| mst_secretdoors | secret_key_1 | Item | config.lua:24 |
-| mst_secretdoors | secret_key_2 | Item | config.lua:34 |
-| mst_secretdoors | secret_key_3 | Item | config.lua:44 |
-| mst_secretdoors | secret_key_4 | Item | config.lua:54 |
-| mst_secretdoors | secret_key_5 | Item | config.lua:69 |
-| mst_secretdoors | secret_key_6 | Item | config.lua:80 |
-| mst_secretdoors | secret_key_7 | Item | config.lua:91 |
-| mst_secretdoors | secret_key_8 | Item | config.lua:102 |
-| mst_secretdoors | secret_key_9 | Item | config.lua:113 |
-| mst_shop | #2f1a0b | itemPrice | config.lua:33 |
-| mst_water | feldflasche | item | config.lua:60 |
-| mst_water | leere_flasche | emptyItem | config.lua:67 |
-| mst_water | saubere_flasche | cleanItem | config.lua:68 |
-| mst_water | schmutzige_flasche | dirtyItem | config.lua:69 |
-| mst_water | leerer_eimer | emptyItem | config.lua:80 |
-| mst_water | sauberer_eimer | cleanItem | config.lua:81 |
-| mst_water | schmutziger_eimer | dirtyItem | config.lua:82 |
-| mst_water | voller_match_eimer | filledItem | config.lua:94 |
-| mst_water | seife | soapItem | config.lua:105 |
-| mst_water | holzkohle_filterbeutel | item | config.lua:116 |
-| mst_water | antibiotika | antidoteItem | config.lua:124 |
+
