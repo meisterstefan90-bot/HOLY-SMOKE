@@ -2,13 +2,14 @@
 
 
 ## INHABER
-| **Ebene** | **Besetzung** |
+| **Position** | **Name** |
 | :--- | :--- |
-| Inhaber | Happy, Sammy |
+| Inhaber | Happy |
+| Inhaber | Happy |
 
 ## PROJEKTLEITUNG
 
-| **Ebene** | **Besetzung** |
+| **Position** | **Name** |
 | :--- | :--- |
 | Projektleiter | MeisterStefan |
 | Stellvertretender Projektleiter | _Frei_ |
