@@ -2,9 +2,8 @@
 # HOLY SMOKE
 
 Willkommen in der offiziellen Dokumentation
-des HOLY SMOKE RedM-Servers.
+des HOLY SMOKE RedMServers.
 
-## Allgemeine Informationen
 
 - [Script Status](script-status.md)
 - [Tastaturbelegung](tastaturbelegung.md)
