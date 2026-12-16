@@ -1,17 +1,18 @@
-# MST Documentation
+
+# HOLY SMOKE
 
 Willkommen in der offiziellen Dokumentation
-der MST RedM Scripts.
+des HOLY SMOKE RedM-Servers.
 
-Hier findest du alle Informationen zu unseren
-Skripten.
+## Allgemeine Informationen
 
-## Dokumentation
+- [Script Status](script-status.md)
+- [Tastaturbelegung](tastaturbelegung.md)
+- [Befehle](befehle.md)
+- [Props](props.md)
 
-- Installation
-- Konfiguration
-- Abhängigkeiten
-- Befehle
-- Berechtigungen
-- Events und Exports
-- Updates und Changelogs
+## MST SERVICE
+
+Informationen zu unseren Skripten, Funktionen,
+Befehlen und Konfigurationen findest du
+in den jeweiligen Kategorien.
