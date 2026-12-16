@@ -25,7 +25,7 @@
 | Fraktionsleitung | _Frei_ | &nbsp; | Supportleitung | _Frei_ | &nbsp; | Eventleitung | Azu |
 | Stv. Fraktionsleitung | _Frei_ | &nbsp; | Stv. Supportleitung | _Frei_ | &nbsp; | Stv. Eventleitung | _Frei_ |
 
-
+## SUPPORT
 | **Fraktionverwaltung** |  |  | &nbsp; | **Support** |  |  | &nbsp; | **Eventteam** |
 | :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: | :--- |
 | **Native** | **Crime** | **Allgemein** | &nbsp; | **Supporter** | **Test-Supporter** | **Guide** | &nbsp; | **Event** |
