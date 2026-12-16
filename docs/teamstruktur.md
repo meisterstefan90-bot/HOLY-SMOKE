@@ -5,7 +5,7 @@
 | **Position** | **Name** |
 | :--- | :--- |
 | Inhaber | Happy |
-| Inhaber | Happy |
+| Inhaber | Samy |
 
 ## PROJEKTLEITUNG
 
