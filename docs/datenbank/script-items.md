@@ -1,6 +1,31 @@
 # Datenbank – Script Items
 
 Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht jeweils als Bereichsüberschrift über den zugehörigen Items.
+
+## mst_doorlocks
+<table>
+  <thead>
+    <tr>
+      <th>Datenbankname</th>
+      <th>Anzeigename</th>
+      <th>Gewicht</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>dietrich</code></td>
+      <td>Dietrich</td>
+      <td>0.10</td>
+    </tr>
+    <tr>
+      <th colspan="3" style="text-align:center;">Beschreibung</th>
+    </tr>
+    <tr>
+      <td colspan="3">Ein kleines Werkzeug zum Öffnen und Knacken verschlossener Türen und Schlösser. Besonders bei Einbrüchen nützlich.</td>
+    </tr>
+  </tbody>
+</table>
+
 ## mst_blindfold
 <table>
   <thead>
