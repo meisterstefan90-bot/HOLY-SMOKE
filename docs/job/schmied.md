@@ -1,11 +1,13 @@
 # Job – Schmied
 
-Diese Seite dokumentiert Zuständigkeiten, Zugänge, Arbeitsorte und die technische Umsetzung des Jobs **Schmied**.
+Übersicht für den Job **Schmied** mit technischem Job-Label, Standort und Rangstruktur.
 
-## Konfiguration
+## Schmied
 
-| **Bereich** | **Information** |
-| :--- | :--- |
-| Zuständigkeit | _Noch nicht eingetragen_ |
-| Arbeitsort | _Noch nicht eingetragen_ |
-| Zugehörige Skripts | _Noch nicht eingetragen_ |
+| **Job-Label** | **Job-Name** | **Stadt** |
+| :--- | :--- | :--- |
+| _Noch nicht eingetragen_ | _Noch nicht eingetragen_ | _Noch nicht eingetragen_ |
+
+| **Rang-ID** | **Rang** |
+| :---: | :--- |
+| _Noch nicht eingetragen_ | _Noch nicht eingetragen_ |
