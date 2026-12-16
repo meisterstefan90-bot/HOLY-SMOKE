@@ -26,7 +26,7 @@
 | Stv. Fraktionsleitung | _Frei_ | &nbsp; | Stv. Supportleitung | _Frei_ | &nbsp; | Stv. Eventleitung | _Frei_ |
 
 
-| **Fraktion** |  |  | &nbsp; | **Support** |  |  | &nbsp; | **Eventteam** |
+| **Fraktionverwaltung** |  |  | &nbsp; | **Support** |  |  | &nbsp; | **Eventteam** |
 | :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: | :--- |
 | **Native** | **Crime** | **Allgemein** | &nbsp; | **Supporter** | **Test-Supporter** | **Guide** | &nbsp; | **Event** |
 | Lisa | Tim | _Frei_ | &nbsp; | _Frei_ | _Frei_ | _Frei_ | &nbsp; | Woelfin Saphira |
