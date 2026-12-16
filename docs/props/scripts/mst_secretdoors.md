@@ -1,0 +1,35 @@
+# Props – mst_secretdoors
+
+| **Prop** |
+| :--- |
+| `MP006_A1SUPP_MOONSHINE04` |
+| `MP006_A1SUPP_MOONSHINE04_PLUG` |
+| `MP006_A2SUPP_MOONSHINE02` |
+| `MP006_A2SUPP_MOONSHINE02_PLUG` |
+| `MP006_A3SUPP_MOONSHINE01` |
+| `MP006_A3SUPP_MOONSHINE01_PLUG` |
+| `MP006_A4SUPP_MOONSHINE03` |
+| `MP006_A4SUPP_MOONSHINE03_PLUG` |
+| `MP006_A4SUPP_MOONSHINE05` |
+| `MP006_A4SUPP_MOONSHINE05_PLUG` |
+| `mp006_mshine_band2` |
+| `mp006_mshine_bar_benchAndFrame` |
+| `mp006_mshine_dressing_1` |
+| `mp006_mshine_dressing_3` |
+| `mp006_mshine_hidden_door_open` |
+| `mp006_mshine_location1` |
+| `mp006_mshine_location2` |
+| `mp006_mshine_pic_04` |
+| `mp006_mshine_pic_09` |
+| `mp006_mshine_shelfwall1` |
+| `mp006_mshine_shelfwall2` |
+| `mp006_mshine_Still_02` |
+| `mp006_mshine_Still_03` |
+| `mp006_mshine_still_hatch` |
+| `mp006_mshine_theme_floral` |
+| `mp006_mshine_theme_goth` |
+| `mp006_mshine_theme_hunter` |
+| `mp006_mshine_theme_refined` |
+| `p_gunsmithtrapdoor01x` |
+| `p_trapdoor01x` |
+| `s_clothingcasedoor01x` |
