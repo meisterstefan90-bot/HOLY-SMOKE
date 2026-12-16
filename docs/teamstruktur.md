@@ -23,4 +23,9 @@
 | **Position** | **Name** | &nbsp; | **Position** | **Name** | &nbsp; | **Position** | **Name** |
 | :--- | :--- | :---: | :--- | :--- | :---: | :--- | :--- |
 | Fraktionsleitung | _Frei_ | &nbsp; | Supportleitung | _Frei_ | &nbsp; | Eventleitung | Azu |
-| Stv. Fraktionsleitung | _Frei_ | &nbsp; | Stv. Supportleitung | _Frei_ | &nbsp; | Stv. Eventleitung | Azu |
+| Stv. Fraktionsleitung | _Frei_ | &nbsp; | Stv. Supportleitung | _Frei_ | &nbsp; | Stv. Eventleitung | _Frei_ |
+
+
+| **Native** | **Crime** | **Allgemein** | &nbsp; | **Support** | **Test-Supporter** | **Guide** | &nbsp; | **Event** |
+| :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: | :--- |
+| Lisa | Tim | _Frei_ | &nbsp; | _Frei_ | _Frei_ | _Frei_ | &nbsp; | Woelfin Saphira |
