@@ -1,5 +1,7 @@
 # Props – mst_water
 
+## mst_water
+
 | **Prop** |
 | :--- |
 | `p_barrel_ladle01x` |
@@ -16,8 +18,4 @@
 | `p_watertrough03x` |
 | `p_watertroughsml01x` |
 | `p_wellpumpnbx01x` |
-| `PROP_HUMAN_PUMP_WATER` |
-| `PROP_HUMAN_PUMP_WATER_BUCKET` |
-| `PROP_HUMAN_PUMP_WATER_BUCKET_MALE_A` |
-| `PROP_HUMAN_PUMP_WATER_FEMALE_B` |
-| `PROP_HUMAN_PUMP_WATER_MALE_A` |
+
