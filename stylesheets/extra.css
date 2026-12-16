@@ -1,0 +1,33 @@
+/* Einheitliche Tabellenlinien für die Dokumentation. */
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td {
+  vertical-align: middle;
+  border-left: 1px solid var(--md-default-fg-color--lighter);
+}
+
+.md-typeset table:not([class]) th:last-child,
+.md-typeset table:not([class]) td:last-child {
+  border-right: 1px solid var(--md-default-fg-color--lighter);
+}
+
+/* Breite des Inhaltsbereichs: nutzt große Bildschirme, bleibt mobil responsiv. */
+.md-grid {
+  max-width: 94%;
+}
+
+/* Tabellen nutzen die komplette verfügbare Breite des Inhaltsbereichs. */
+.md-typeset__table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.md-typeset table:not([class]) {
+  width: 100%;
+}
+
+@media screen and (min-width: 1220px) {
+  .md-grid {
+    max-width: 92rem;
+  }
+}
