@@ -67,7 +67,7 @@
     </tr>
     <tr>
       <td><em>Frei</em></td><td><em>Frei</em></td><td><em>Frei</em></td><td></td>
-      <td><em>Frei</em></td><td><em>Frei</em></td><td></td>
+      <td><em>Frei</em></td><td><em>Frei</em></td><td><em>Frei</em></td><td></td>
       <td><em>Frei</em></td><td></td><td></td>
     </tr>
     <tr>
