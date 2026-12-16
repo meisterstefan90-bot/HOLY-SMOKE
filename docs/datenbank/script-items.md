@@ -96,168 +96,9 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
   </tbody>
 </table>
 
-### Goldwaschfund
 
-<table>
-  <thead>
-    <tr>
-      <th>Datenbankname</th>
-      <th>Anzeigename</th>
-      <th>Gewicht</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>mst_goldpanning</code></td>
-      <td>Goldwaschfund</td>
-      <td>_Offen_</td>
-    </tr>
-    <tr>
-      <th colspan="3" style="text-align:center;">Beschreibung</th>
-    </tr>
-    <tr>
-      <td colspan="3">Konfigurierter Itemwert.</td>
-    </tr>
-  </tbody>
-</table>
-
-### Goldwaschfund
-
-<table>
-  <thead>
-    <tr>
-      <th>Datenbankname</th>
-      <th>Anzeigename</th>
-      <th>Gewicht</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>mst_goldpanning</code></td>
-      <td>Goldwaschfund</td>
-      <td>_Offen_</td>
-    </tr>
-    <tr>
-      <th colspan="3" style="text-align:center;">Beschreibung</th>
-    </tr>
-    <tr>
-      <td colspan="3">Konfigurierter Itemwert.</td>
-    </tr>
-  </tbody>
-</table>
-
-## mst_lumberjack
-
-### Axt
-
-<table>
-  <thead>
-    <tr>
-      <th>Datenbankname</th>
-      <th>Anzeigename</th>
-      <th>Gewicht</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>axt</code></td>
-      <td>Axt</td>
-      <td>1.00</td>
-    </tr>
-    <tr>
-      <th colspan="3" style="text-align:center;">Beschreibung</th>
-    </tr>
-    <tr>
-      <td colspan="3">Ein Werkzeug zum Fällen von Bäumen und zur Verarbeitung von Holz.</td>
-    </tr>
-  </tbody>
-</table>
-
-## mst_madamnazar
-
-### Konfigurationswert
-
-<table>
-  <thead>
-    <tr>
-      <th>Datenbankname</th>
-      <th>Anzeigename</th>
-      <th>Gewicht</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>#2f1a0b</code></td>
-      <td>Konfigurationswert</td>
-      <td>_Offen_</td>
-    </tr>
-    <tr>
-      <th colspan="3" style="text-align:center;">Beschreibung</th>
-    </tr>
-    <tr>
-      <td colspan="3">Konfigurationswert; kein eigenständiges Datenbankitem.</td>
-    </tr>
-  </tbody>
-</table>
-
-## mst_mapcolors
-
-### Konfigurationswert
-
-<table>
-  <thead>
-    <tr>
-      <th>Datenbankname</th>
-      <th>Anzeigename</th>
-      <th>Gewicht</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>Red</code></td>
-      <td>Konfigurationswert</td>
-      <td>_Offen_</td>
-    </tr>
-    <tr>
-      <th colspan="3" style="text-align:center;">Beschreibung</th>
-    </tr>
-    <tr>
-      <td colspan="3">Konfigurationswert; kein eigenständiges Datenbankitem.</td>
-    </tr>
-  </tbody>
-</table>
-
-## mst_mining
-
-### Spitzhacke
-
-<table>
-  <thead>
-    <tr>
-      <th>Datenbankname</th>
-      <th>Anzeigename</th>
-      <th>Gewicht</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>spitzhacke</code></td>
-      <td>Spitzhacke</td>
-      <td>1.00</td>
-    </tr>
-    <tr>
-      <th colspan="3" style="text-align:center;">Beschreibung</th>
-    </tr>
-    <tr>
-      <td colspan="3">Ein Werkzeug zum Abbau von Gestein und Erzen sowie zur Gewinnung von Bodenschätzen.</td>
-    </tr>
-  </tbody>
-</table>
 
 ## mst_secretdoors
-
-### Schlüssel
-
 <table>
   <thead>
     <tr>
@@ -280,8 +121,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
     </tr>
   </tbody>
 </table>
-
-### Schlüssel
 
 <table>
   <thead>
@@ -306,8 +145,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
   </tbody>
 </table>
 
-### Schlüssel
-
 <table>
   <thead>
     <tr>
@@ -330,8 +167,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
     </tr>
   </tbody>
 </table>
-
-### Schlüssel
 
 <table>
   <thead>
@@ -356,8 +191,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
   </tbody>
 </table>
 
-### Schlüssel
-
 <table>
   <thead>
     <tr>
@@ -380,8 +213,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
     </tr>
   </tbody>
 </table>
-
-### Schlüssel
 
 <table>
   <thead>
@@ -406,8 +237,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
   </tbody>
 </table>
 
-### Schlüssel
-
 <table>
   <thead>
     <tr>
@@ -430,8 +259,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
     </tr>
   </tbody>
 </table>
-
-### Schlüssel
 
 <table>
   <thead>
@@ -456,8 +283,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
   </tbody>
 </table>
 
-### Schlüssel
-
 <table>
   <thead>
     <tr>
@@ -481,37 +306,7 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
   </tbody>
 </table>
 
-## mst_shop
-
-### Konfigurationswert
-
-<table>
-  <thead>
-    <tr>
-      <th>Datenbankname</th>
-      <th>Anzeigename</th>
-      <th>Gewicht</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>#2f1a0b</code></td>
-      <td>Konfigurationswert</td>
-      <td>_Offen_</td>
-    </tr>
-    <tr>
-      <th colspan="3" style="text-align:center;">Beschreibung</th>
-    </tr>
-    <tr>
-      <td colspan="3">Konfigurationswert; kein eigenständiges Datenbankitem.</td>
-    </tr>
-  </tbody>
-</table>
-
 ## mst_telegram
-
-### Telegramm-Adler
-
 <table>
   <thead>
     <tr>
@@ -534,8 +329,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
     </tr>
   </tbody>
 </table>
-
-### Telegramm-Stift
 
 <table>
   <thead>
@@ -560,8 +353,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
   </tbody>
 </table>
 
-### Telegrammpapier
-
 <table>
   <thead>
     <tr>
@@ -584,8 +375,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
     </tr>
   </tbody>
 </table>
-
-### Telegramm
 
 <table>
   <thead>
@@ -611,9 +400,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
 </table>
 
 ## mst_water
-
-### Feldflasche
-
 <table>
   <thead>
     <tr>
@@ -636,8 +422,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
     </tr>
   </tbody>
 </table>
-
-### Flasche
 
 <table>
   <thead>
@@ -662,8 +446,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
   </tbody>
 </table>
 
-### Flasche
-
 <table>
   <thead>
     <tr>
@@ -686,8 +468,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
     </tr>
   </tbody>
 </table>
-
-### Flasche
 
 <table>
   <thead>
@@ -712,8 +492,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
   </tbody>
 </table>
 
-### Eimer
-
 <table>
   <thead>
     <tr>
@@ -736,8 +514,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
     </tr>
   </tbody>
 </table>
-
-### Eimer
 
 <table>
   <thead>
@@ -762,8 +538,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
   </tbody>
 </table>
 
-### Eimer
-
 <table>
   <thead>
     <tr>
@@ -786,8 +560,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
     </tr>
   </tbody>
 </table>
-
-### Eimer
 
 <table>
   <thead>
@@ -812,8 +584,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
   </tbody>
 </table>
 
-### Seife
-
 <table>
   <thead>
     <tr>
@@ -837,8 +607,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
   </tbody>
 </table>
 
-### Holzkohle Filterbeutel
-
 <table>
   <thead>
     <tr>
@@ -861,8 +629,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
     </tr>
   </tbody>
 </table>
-
-### Antibiotika
 
 <table>
   <thead>
