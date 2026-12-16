@@ -1,15 +1,25 @@
-/* Breite Tabellen bleiben lesbar und können horizontal gescrollt werden. */
+/* Die Dokumentationsfläche nutzt die verfügbare Bildschirmbreite. */
+.md-grid {
+  max-width: none;
+  margin-left: 1.25rem;
+  margin-right: 1.25rem;
+}
+
+.md-content__inner {
+  max-width: none;
+  margin: 0;
+}
+
+/* Tabellen füllen die verfügbare Seitenbreite ohne eigenen Scrollbereich. */
 .md-typeset__scrollwrap {
   width: 100%;
-  overflow-x: auto;
-  padding-bottom: 0.6rem;
+  overflow-x: visible;
 }
 
 .md-typeset table:not([class]) {
   display: table;
   width: 100%;
-  min-width: 56rem;
-  white-space: normal;
+  table-layout: auto;
 }
 
 .md-typeset table:not([class]) th,
