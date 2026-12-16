@@ -15,7 +15,7 @@
 
 ## HIGHTEAM
 | **Position** | **Name** | &nbsp; | **Position** | **Name** | &nbsp; | **Position** | **Name** |
-| :--- | :--- | :---: | :--- | :--- |
+| :--- | :--- | :---: | :--- | :--- | :---: | :--- | :--- |
 | Developer | Azu | &nbsp; | Highteam | _Frei_ | &nbsp; | Management | _Frei_ |
 | Developer | Waschbär | &nbsp; | Highteam | _Frei_ | &nbsp; | Management | _Frei_ |
 
