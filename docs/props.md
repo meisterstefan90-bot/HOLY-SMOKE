@@ -6,7 +6,6 @@
 | mst_bin | p_trashbin01bx |
 | mst_bin | p_trashbin01x |
 | mst_blindfold | mp_ |
-| mst_blindfold | mp_male |
 | mst_crafting | p_benchwork01x |
 | mst_crafting | p_chestmedproduce01x |
 | mst_crafting | p_chestmedwicker01x |
