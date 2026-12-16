@@ -19,18 +19,8 @@
 | Developer | Azu | &nbsp; | Highteam | _Frei_ | &nbsp; | Management | _Frei_ |
 | Developer | Waschbär | &nbsp; | Highteam | _Frei_ | &nbsp; | Management | _Frei_ |
 
-
-
-
-
-
-
-
-
 ## LEITUNG
-
-| **Bereich** | **Leitung** | **Stellvertretende Leitung** | **Unterbereiche** |
-| :--- | :--- | :--- | :--- |
-| Fraktion | _Frei_ | _Frei_ | Native, Crime, Allgemein |
-| Support | _Frei_ | _Frei_ | Support, Test-Supporter, Guide |
-| Event | Asu | _Frei_ | Event |
+| **Position** | **Name** | &nbsp; | **Position** | **Name** | &nbsp; | **Position** | **Name** |
+| :--- | :--- | :---: | :--- | :--- | :---: | :--- | :--- |
+| Fraktionsleitung | _Frei_ | &nbsp; | Supportleitung | _Frei_ | &nbsp; | Eventleitung | Azu |
+| Stv. Fraktionsleitung | _Frei_ | &nbsp; | Stv. Supportleitung | _Frei_ | &nbsp; | Stv. Eventleitung | Azu |
