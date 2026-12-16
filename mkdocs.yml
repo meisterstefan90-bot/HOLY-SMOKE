@@ -160,3 +160,7 @@ nav:
           - mst_playersearch: scripts/mst_playersearch.md
           - mst_secretdoors: scripts/mst_secretdoors.md
           - mst_weaponrestriction: scripts/mst_weaponrestriction.md
+
+extra_css:
+  - stylesheets/extra.css
+
