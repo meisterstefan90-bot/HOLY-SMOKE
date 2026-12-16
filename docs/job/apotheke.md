@@ -1,11 +1,15 @@
 # Job – Apotheke
 
-Diese Seite dokumentiert Zuständigkeiten, Zugänge, Arbeitsorte und die technische Umsetzung des Jobs **Apotheke**.
+Übersicht der Apotheke mit technischem Job-Label und Rangstruktur.
 
-## Konfiguration
+## Downtown Pharmacy
 
-| **Bereich** | **Information** |
-| :--- | :--- |
-| Zuständigkeit | _Noch nicht eingetragen_ |
-| Arbeitsort | _Noch nicht eingetragen_ |
-| Zugehörige Skripts | _Noch nicht eingetragen_ |
+| **Job-Label** | **Job-Name** | **Stadt** |
+| :--- | :--- | :--- |
+| `apotheke_pharmacy` | Downtown Pharmacy | Washington |
+
+| **Rang-ID** | **Rang** |
+| :---: | :--- |
+| 0 | Apotheker Lehrling |
+| 1 | Approbierter Apotheker |
+| 2 | Chefapotheker |

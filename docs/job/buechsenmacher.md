@@ -1,11 +1,56 @@
 # Job – Büchsenmacher
 
-Diese Seite dokumentiert Zuständigkeiten, Zugänge, Arbeitsorte und die technische Umsetzung des Jobs **Büchsenmacher**.
+Übersicht der Büchsenmacher mit technischen Job-Labels, Standorten und Rangstrukturen.
 
-## Konfiguration
+## Stadt
 
-| **Bereich** | **Information** |
+| **Job-Label** | **Stadt** |
 | :--- | :--- |
-| Zuständigkeit | _Noch nicht eingetragen_ |
-| Arbeitsort | _Noch nicht eingetragen_ |
-| Zugehörige Skripts | _Noch nicht eingetragen_ |
+| `gunsmith_wg` | Washington |
+| `gunsmith_sf` | San Francisco |
+
+| **Rang-ID** | **Rang** |
+| :---: | :--- |
+| 0 | Lehrling |
+| 1 | Büchsenmachergehilfe |
+| 2 | Büchsenmachergeselle |
+| 3 | Büchsenmacher |
+| 4 | Büchsenmachermeister |
+| 5 | Stellvertretender Inhaber |
+| 6 | Inhaber |
+
+## Dorf
+
+| **Job-Label** | **Stadt** |
+| :--- | :--- |
+| `gunsmith_cb` | Cumberland |
+| `gunsmith_fb` | Fredericksburg |
+| `gunsmith_wc` | Winchester |
+| `gunsmith_dv` | Denver |
+
+| **Rang-ID** | **Rang** |
+| :---: | :--- |
+| 0 | Lehrling |
+| 1 | Werkstattgehilfe |
+| 2 | Geselle |
+| 3 | Büchsenmacher |
+| 4 | Werkstattmeister |
+| 5 | Stellvertretender Inhaber |
+| 6 | Inhaber |
+
+## Mexiko
+
+| **Job-Label** | **Stadt** |
+| :--- | :--- |
+| `gunsmith_cm` | Ciudad de México |
+| `gunsmith_cj` | Ciudad Juárez |
+
+| **Rang-ID** | **Rang** |
+| :---: | :--- |
+| 0 | Lehrling |
+| 1 | Waffenschmiedgehilfe |
+| 2 | Waffenschmiedgeselle |
+| 3 | Waffenschmied |
+| 4 | Waffenschmiedmeister |
+| 5 | Stellvertretender Inhaber |
+| 6 | Inhaber |
