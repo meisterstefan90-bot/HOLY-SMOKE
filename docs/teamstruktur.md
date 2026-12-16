@@ -25,8 +25,42 @@
 | Fraktionsleitung | _Frei_ | &nbsp; | Supportleitung | _Frei_ | &nbsp; | Eventleitung | Azu |
 | Stv. Fraktionsleitung | _Frei_ | &nbsp; | Stv. Supportleitung | _Frei_ | &nbsp; | Stv. Eventleitung | _Frei_ |
 
-## SUPPORT
-| **Fraktionverwaltung** |  |  | &nbsp; | **Support** |  |  | &nbsp; | **Eventteam** |
-| :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: | :--- |
-| **Native** | **Crime** | **Allgemein** | &nbsp; | **Supporter** | **Test-Supporter** | **Guide** | &nbsp; | **Event** |
-| Lisa | Tim | _Frei_ | &nbsp; | _Frei_ | _Frei_ | _Frei_ | &nbsp; | Woelfin Saphira |
+<table>
+  <thead>
+    <tr>
+      <th colspan="3" style="text-align:center;">Fraktion</th>
+      <th></th>
+      <th colspan="3" style="text-align:center;">Support</th>
+      <th></th>
+      <th colspan="3" style="text-align:center;">Eventteam</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Native</th>
+      <th>Crime</th>
+      <th>Allgemein</th>
+      <td></td>
+      <th>Supporter</th>
+      <th>Test-Supporter</th>
+      <th>Guide</th>
+      <td></td>
+      <th>Event</th>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Lisa</td>
+      <td>Tim</td>
+      <td><em>Frei</em></td>
+      <td></td>
+      <td><em>Frei</em></td>
+      <td><em>Frei</em></td>
+      <td><em>Frei</em></td>
+      <td></td>
+      <td>Woelfin Saphira</td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
