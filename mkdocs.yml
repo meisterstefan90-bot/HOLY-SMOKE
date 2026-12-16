@@ -35,6 +35,9 @@ plugins:
 extra_css:
   - stylesheets/extra.css
 
+extra_javascript:
+  - javascripts/nav-state.js
+
 markdown_extensions:
   - admonition
   - tables
