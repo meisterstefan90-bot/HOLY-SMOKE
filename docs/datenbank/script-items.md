@@ -1,6 +1,6 @@
 # Datenbank – Script Items
 
-Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht jeweils als Bereichsüberschrift über den zugehörigen Items.
+Diese Liste enthält die von Skripts verwendeten Items. Der Skriptname steht jeweils als Bereichsüberschrift über den zugehörigen Items.
 
 ## mst_doorlocks
 <table>
@@ -46,30 +46,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
     </tr>
     <tr>
       <td colspan="3">Eine Augenbinde, mit der einer Person die Sicht vollständig genommen werden kann.</td>
-    </tr>
-  </tbody>
-</table>
-
-## mst_doorlocks
-<table>
-  <thead>
-    <tr>
-      <th>Datenbankname</th>
-      <th>Anzeigename</th>
-      <th>Gewicht</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>dietrich</code></td>
-      <td>Dietrich</td>
-      <td>_Offen_</td>
-    </tr>
-    <tr>
-      <th colspan="3" style="text-align:center;">Beschreibung</th>
-    </tr>
-    <tr>
-      <td colspan="3">Werkzeug zum Knacken von Türen und Schlössern.</td>
     </tr>
   </tbody>
 </table>
