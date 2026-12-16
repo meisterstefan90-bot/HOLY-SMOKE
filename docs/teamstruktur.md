@@ -10,7 +10,7 @@
 ## PROJEKTLEITUNG
 | **Position** | **Name** | &nbsp; | **Position** | **Name** |
 | :--- | :--- | :---: | :--- | :--- |
-| Projektleiter | MeisterStefan | &nbsp; | Stellvertretender Projektleiter | _Frei_ |
+| Projektleiter | MeisterStefan | &nbsp; | Stv. Projektleiter | _Frei_ |
 
 
 ## HIGHTEAM
