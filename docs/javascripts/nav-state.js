@@ -1,31 +1,33 @@
 /* Speichert den manuell gewählten Auf-/Zu-Status der Seitennavigation. */
 (() => {
-  const storageKey = "horizon-navigation-state";
+  // Neue Versionskennung: frühere, nicht mehr passende Menü-IDs werden ignoriert.
+  const storageKey = "horizon-navigation-expanded-v2";
 
   const getNavigationToggles = () =>
     Array.from(document.querySelectorAll("input.md-nav__toggle[id^='__nav_']"));
 
   const readState = () => {
     try {
-      return JSON.parse(localStorage.getItem(storageKey)) || {};
+      return JSON.parse(localStorage.getItem(storageKey)) || [];
     } catch (_) {
-      return {};
+      return [];
     }
   };
 
   const writeState = () => {
-    const state = {};
-    getNavigationToggles().forEach((toggle) => {
-      state[toggle.id] = toggle.checked;
-    });
-    localStorage.setItem(storageKey, JSON.stringify(state));
+    const expanded = getNavigationToggles()
+      .filter((toggle) => toggle.checked)
+      .map((toggle) => toggle.id);
+    localStorage.setItem(storageKey, JSON.stringify(expanded));
   };
 
   const restoreState = () => {
-    const state = readState();
+    const expanded = new Set(readState());
     getNavigationToggles().forEach((toggle) => {
-      if (Object.prototype.hasOwnProperty.call(state, toggle.id)) {
-        toggle.checked = state[toggle.id];
+      // Nur bewusst geöffnete Bereiche wieder öffnen. Der aktive Pfad bleibt
+      // dadurch immer sichtbar und wird nie durch einen alten Status geschlossen.
+      if (expanded.has(toggle.id)) {
+        toggle.checked = true;
       }
       toggle.addEventListener("change", writeState);
     });
