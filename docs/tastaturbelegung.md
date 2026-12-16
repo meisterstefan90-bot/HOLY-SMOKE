@@ -3,9 +3,7 @@
 | **Skript** | **Funktion / Config** | **Taste laut Config** | **Hash** | **Beschreibung** | **Quelle** |
 | --- | --- | --- | --- | --- | --- |
 | `mst_bin` | `Config.KeysSearch` | G | `0X760A9C6F` | Taste G: Startet das Durchsuchen einer Mülltonne. | `config\config.lua` |
-
 | `mst_crafting` | `Config.Keys` | G | `0X760A9C6F` | Taste, mit der eine Craftingstation geöffnet oder benutzt wird. | `config\config.lua` |
-
 | `mst_drugdealer` | `Config.Keys` | G | `0X760A9C6F` | Taste G, mit der ein Drogenhändler angesprochen wird. | `config\config.lua` |
 | `mst_ffa` | `Config.Keys` | G | `0X760A9C6F` | Taste G öffnet das FFA Menü am Eingang. | `config\config.lua` |
 | `mst_madamnazar` | `Config.KeysBuy` | G | `0X760A9C6F` | Taste G öffnet den Kauf Dialog bei Madam Nazar. | `config\config.lua` |
