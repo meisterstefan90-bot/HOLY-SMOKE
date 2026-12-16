@@ -14,25 +14,15 @@
 | Stellvertretender Projektleiter | _Frei_ |
 
 ## HIGHTEAM
-| **Position** | **Name** | &nbsp; | **Position** | **Name** |
+| **Position** | **Name** | &nbsp; | **Position** | **Name** | &nbsp; | **Position** | **Name** |
 | :--- | :--- | :---: | :--- | :--- |
-| Highteam | _Frei_ | &nbsp; | Developer | Azu |
-| Highteam | _Frei_ | &nbsp; | Developer | Waschbär |
+| Developer | Azu | &nbsp; | Highteam | _Frei_ | &nbsp; | Management | _Frei_ |
+| Developer | Waschbär | &nbsp; | Highteam | _Frei_ | &nbsp; | Management | _Frei_ |
 
 
 
-| Highteam | _Frei_ |
 
-| Developer | Azu |
-| Developer | Waschbär |
 
-| **Position** | **Name** |
-| Highteam | _Frei_ |
-| Highteam | _Frei_ |
-
-| **Position** | **Name** |
-| Management | _Frei_ |
-| Management | _Frei_ |
 
 
 
