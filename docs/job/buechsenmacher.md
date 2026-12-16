@@ -4,10 +4,10 @@
 
 ## Stadt
 
-| **Job-Label** | **Stadt** |
-| :--- | :--- |
-| `gunsmith_wg` | Washington |
-| `gunsmith_sf` | San Francisco |
+| **Job-Label** | **Job-Name** | **Stadt** |
+| :--- | :--- | :--- |
+| `gunsmith_wg` | – | Washington |
+| `gunsmith_sf` | – | San Francisco |
 
 | **Rang-ID** | **Rang** |
 | :---: | :--- |
@@ -21,12 +21,12 @@
 
 ## Dorf
 
-| **Job-Label** | **Stadt** |
-| :--- | :--- |
-| `gunsmith_cb` | Cumberland |
-| `gunsmith_fb` | Fredericksburg |
-| `gunsmith_wc` | Winchester |
-| `gunsmith_dv` | Denver |
+| **Job-Label** | **Job-Name** | **Stadt** |
+| :--- | :--- | :--- |
+| `gunsmith_cb` | – | Cumberland |
+| `gunsmith_fb` | – | Fredericksburg |
+| `gunsmith_wc` | – | Winchester |
+| `gunsmith_dv` | – | Denver |
 
 | **Rang-ID** | **Rang** |
 | :---: | :--- |
@@ -40,10 +40,10 @@
 
 ## Mexiko
 
-| **Job-Label** | **Stadt** |
-| :--- | :--- |
-| `gunsmith_cm` | Ciudad de México |
-| `gunsmith_cj` | Ciudad Juárez |
+| **Job-Label** | **Job-Name** | **Stadt** |
+| :--- | :--- | :--- |
+| `gunsmith_cm` | – | Ciudad de México |
+| `gunsmith_cj` | – | Ciudad Juárez |
 
 | **Rang-ID** | **Rang** |
 | :---: | :--- |
