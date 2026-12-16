@@ -25,7 +25,6 @@ theme:
   features:
     - navigation.top
     - navigation.sections
-    - navigation.expand
     - search.suggest
     - search.highlight
     - content.code.copy
