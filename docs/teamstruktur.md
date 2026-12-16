@@ -1,20 +1,19 @@
 # Teamstruktur
 
 
-## Inhaber
-| **Ebene** | **Besetzung** |
-| :--- | :--- |
-
-
-## Projektleitung
-
+## INHABER
 | **Ebene** | **Besetzung** |
 | :--- | :--- |
 | Inhaber | Happy, Sammy |
+
+## PROJEKTLEITUNG
+
+| **Ebene** | **Besetzung** |
+| :--- | :--- |
 | Projektleiter | MeisterStefan |
 | Stellvertretender Projektleiter | _Frei_ |
 
-## Hauptbereiche
+## HIGHTEAM
 
 | **Developer** | **High-Team** | **Management** |
 | :--- | :--- | :--- |
