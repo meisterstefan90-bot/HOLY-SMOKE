@@ -47,17 +47,17 @@ nav:
   - Teamregeln: teamregeln.md
   - Anti-Cheat: anticheat.md
   - Admin-Befehle: admin-befehle.md
+  - Tastaturbelegung:
+      - Alle: tastaturbelegung.md
+      - Einzelne Skripts: tastaturbelegung/einzelne-skripts.md
+  - Datenbank:
+      - Waffen: datenbank/waffen.md
+      - Munition: datenbank/munition.md
+      - Items: datenbank/items.md
+      - Rezepte: datenbank/rezepte.md
+  - MLO: mlo.md
   - MST Service:
-      - MLO: mlo.md
       - Skriptstatus: script-status.md
-      - Tastaturbelegung:
-          - Alle: tastaturbelegung.md
-          - Einzelne Skripts: tastaturbelegung/einzelne-skripts.md
-      - Datenbank:
-          - Waffen: datenbank/waffen.md
-          - Munition: datenbank/munition.md
-          - Items: datenbank/items.md
-          - Rezepte: datenbank/rezepte.md
       - Befehle:
           - Alle: befehle.md
           - Einzelne Skripts: befehle/einzelne-skripts.md
