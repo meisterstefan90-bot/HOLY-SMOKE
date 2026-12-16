@@ -1,7 +1,7 @@
 /* Speichert den manuell gewählten Auf-/Zu-Status der Seitennavigation. */
 (() => {
   // Neue Versionskennung: frühere, nicht mehr passende Menü-IDs werden ignoriert.
-  const storageKey = "horizon-navigation-expanded-v2";
+  const storageKey = "horizon-navigation-expanded-v3";
 
   const getNavigationToggles = () =>
     Array.from(document.querySelectorAll("input.md-nav__toggle[id^='__nav_']"));
