@@ -1,138 +1,7 @@
 # Datenbank – Script Items
 
 Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht jeweils als Bereichsüberschrift über den zugehörigen Items.
-
-## mst_bankrobbery
-
-### Sprengstoff
-
-<table>
-  <thead>
-    <tr>
-      <th>Datenbankname</th>
-      <th>Anzeigename</th>
-      <th>Gewicht</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>sprengstoff</code></td>
-      <td>Sprengstoff</td>
-      <td>1.00</td>
-    </tr>
-    <tr>
-      <th colspan="3" style="text-align:center;">Beschreibung</th>
-    </tr>
-    <tr>
-      <td colspan="3">Ein gefährlicher Sprengsatz zur gewaltsamen Öffnung von Tresoren und anderen gesicherten Behältnissen.</td>
-    </tr>
-  </tbody>
-</table>
-
-### Geldsack
-
-<table>
-  <thead>
-    <tr>
-      <th>Datenbankname</th>
-      <th>Anzeigename</th>
-      <th>Gewicht</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>geldsack</code></td>
-      <td>Geldsack</td>
-      <td>0.50</td>
-    </tr>
-    <tr>
-      <th colspan="3" style="text-align:center;">Beschreibung</th>
-    </tr>
-    <tr>
-      <td colspan="3">Ein gefüllter Stoffbeutel mit Bargeld. Häufige Beute bei Überfällen, Raubzügen und anderen kriminellen Geschäften.</td>
-    </tr>
-  </tbody>
-</table>
-
-### Goldbarren
-
-<table>
-  <thead>
-    <tr>
-      <th>Datenbankname</th>
-      <th>Anzeigename</th>
-      <th>Gewicht</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>goldbarren</code></td>
-      <td>Goldbarren</td>
-      <td>1.00</td>
-    </tr>
-    <tr>
-      <th colspan="3" style="text-align:center;">Beschreibung</th>
-    </tr>
-    <tr>
-      <td colspan="3">Ein wertvoller Barren aus massivem Gold. Kann verkauft oder gegen Bargeld eingetauscht werden.</td>
-    </tr>
-  </tbody>
-</table>
-
-### Goldmützen
-
-<table>
-  <thead>
-    <tr>
-      <th>Datenbankname</th>
-      <th>Anzeigename</th>
-      <th>Gewicht</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>goldmuetzen</code></td>
-      <td>Goldmützen</td>
-      <td>0.50</td>
-    </tr>
-    <tr>
-      <th colspan="3" style="text-align:center;">Beschreibung</th>
-    </tr>
-    <tr>
-      <td colspan="3">Wertvolle Goldmünzen, die unter anderem aus ausgeraubten Tresoren und gesicherten Geldverstecken stammen. Können bei geeigneten Händlern gegen Bargeld eingetauscht werden.</td>
-    </tr>
-  </tbody>
-</table>
-
-### Zünder
-
-<table>
-  <thead>
-    <tr>
-      <th>Datenbankname</th>
-      <th>Anzeigename</th>
-      <th>Gewicht</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>zuender</code></td>
-      <td>Zünder</td>
-      <td>1.00</td>
-    </tr>
-    <tr>
-      <th colspan="3" style="text-align:center;">Beschreibung</th>
-    </tr>
-    <tr>
-      <td colspan="3">Ein mechanischer Zündmechanismus zur Auslösung eines Sprengsatzes. Wird für die Verwendung von Sprengstoff benötigt.</td>
-    </tr>
-  </tbody>
-</table>
-
 ## mst_blindfold
-
-### Augenbinde
-
 <table>
   <thead>
     <tr>
@@ -157,9 +26,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
 </table>
 
 ## mst_doorlocks
-
-### Dietrich
-
 <table>
   <thead>
     <tr>
@@ -184,9 +50,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
 </table>
 
 ## mst_goldpanning
-
-### Goldwaschrinne
-
 <table>
   <thead>
     <tr>
@@ -209,8 +72,6 @@ Diese Liste enthält die von MST-Skripts verwendeten Items. Der Skriptname steht
     </tr>
   </tbody>
 </table>
-
-### Goldwaschpfanne
 
 <table>
   <thead>
