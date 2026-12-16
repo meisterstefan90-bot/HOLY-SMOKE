@@ -41,10 +41,10 @@ markdown_extensions:
 nav:
   - Startseite: index.md
   - Script Status: script-status.md
+  - Ressourcen: ressourcen.md
   - Tastaturbelegung: tastaturbelegung.md
   - Befehle: befehle.md
   - Props: props.md
-  - Items: items.md
 
   - MST SERVICE:
 
@@ -162,6 +162,6 @@ nav:
           - mst_secretdoors: scripts/mst_secretdoors.md
           - mst_weaponrestriction: scripts/mst_weaponrestriction.md
 
-extra_css:
-  - stylesheets/extra.css
+
+
 
