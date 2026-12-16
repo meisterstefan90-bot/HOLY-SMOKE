@@ -2,16 +2,15 @@
 
 
 ## INHABER
-| **Position** | **Name** |
-| :--- | :--- |
-| Inhaber | Happy |
-| Inhaber | Samy |
+| :--- | :--- || :--- | :--- |
+| Inhaber | Happy | | Inhaber | Samy |
+
 
 ## PROJEKTLEITUNG
-| **Position** | **Name** |
-| :--- | :--- |
-| Projektleiter | MeisterStefan |
-| Stellvertretender Projektleiter | _Frei_ |
+| **Position** | **Name** | &nbsp; | **Position** | **Name** |
+| :--- | :--- || :--- | :--- || :--- |
+| Projektleiter | MeisterStefan | &nbsp; | Stellvertretender Projektleiter | _Frei_ |
+
 
 ## HIGHTEAM
 | **Position** | **Name** | &nbsp; | **Position** | **Name** | &nbsp; | **Position** | **Name** |
