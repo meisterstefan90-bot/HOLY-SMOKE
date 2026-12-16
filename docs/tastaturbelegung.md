@@ -1,6 +1,6 @@
 # Tastenübersicht
 
-| **Skript** | **Taste** | **Hash** | **Beschreibung** | **Quelle** |
+| ## Skript | ##Taste | ##Hash | ##Beschreibung | ##Quelle |
 | :---: | :---: | :---: | --- | :---: |
 | mst_bin | G | 0x760a9c6f | Durchsucht eine Mülltonne. | config.lua |
 |  |  |  |  |  |
