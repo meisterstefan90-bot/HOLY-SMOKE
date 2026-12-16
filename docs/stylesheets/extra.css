@@ -37,4 +37,11 @@
 .md-typeset table:not([class]) th,
 .md-typeset table:not([class]) td {
   vertical-align: middle;
+  border-left: 1px solid var(--md-default-fg-color--lighter);
 }
+
+.md-typeset table:not([class]) th:last-child,
+.md-typeset table:not([class]) td:last-child {
+  border-right: 1px solid var(--md-default-fg-color--lighter);
+}
+
