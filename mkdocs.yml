@@ -94,8 +94,21 @@ nav:
   - MST Service:
       - Status: script-status.md
       - Befehle: befehle.md
-      - Tastaturbelegung: tastaturbelegung.md
-      - Props: props.md
+      - Tastenübersicht: tastaturbelegung.md
+      - Props:
+          - Alle: props.md
+          - mst_bin: props/scripts/mst_bin.md
+          - mst_blindfold: props/scripts/mst_blindfold.md
+          - mst_crafting: props/scripts/mst_crafting.md
+          - mst_doorlocks: props/scripts/mst_doorlocks.md
+          - mst_ffa: props/scripts/mst_ffa.md
+          - mst_goldpanning: props/scripts/mst_goldpanning.md
+          - mst_madamnazar: props/scripts/mst_madamnazar.md
+          - mst_minigames: props/scripts/mst_minigames.md
+          - mst_pinboard: props/scripts/mst_pinboard.md
+          - mst_secretdoors: props/scripts/mst_secretdoors.md
+          - mst_telegram: props/scripts/mst_telegram.md
+          - mst_water: props/scripts/mst_water.md
       - Items: item.md
       - Skripte:
           - Dependencies:
