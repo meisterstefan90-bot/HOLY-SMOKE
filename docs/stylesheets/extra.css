@@ -1,39 +1,4 @@
-/* Die Dokumentationsfläche nutzt die gesamte verfügbare Breite. */
-.md-grid {
-  max-width: none !important;
-  margin-left: 1.25rem !important;
-  margin-right: 1.25rem !important;
-}
-
-.md-content,
-.md-content__inner {
-  max-width: none !important;
-  margin: 0 !important;
-}
-
-/* Die rechte Inhaltsnavigation wird für breite Dokumenttabellen ausgeblendet. */
-@media screen and (min-width: 76.25em) {
-  .md-main__inner {
-    grid-template-columns: 12.1rem minmax(0, 1fr) !important;
-  }
-
-  .md-sidebar--secondary {
-    display: none !important;
-  }
-}
-
-/* Tabellen füllen die verfügbare Seitenbreite ohne eigenen Scrollbereich. */
-.md-typeset__scrollwrap {
-  width: 100% !important;
-  overflow-x: visible !important;
-}
-
-.md-typeset table:not([class]) {
-  display: table !important;
-  width: 100% !important;
-  table-layout: auto;
-}
-
+/* Einheitliche Tabellenlinien für die Dokumentation. */
 .md-typeset table:not([class]) th,
 .md-typeset table:not([class]) td {
   vertical-align: middle;
@@ -44,4 +9,3 @@
 .md-typeset table:not([class]) td:last-child {
   border-right: 1px solid var(--md-default-fg-color--lighter);
 }
-
