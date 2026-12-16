@@ -1,0 +1,32 @@
+site_name: MST Documentation
+site_description: Documentation for MST RedM Scripts
+
+theme:
+  name: material
+  language: de
+
+  palette:
+    - scheme: slate
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: Light Mode
+
+    - scheme: default
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Dark Mode
+
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Startseite: index.md
