@@ -8,19 +8,35 @@
 | Inhaber | Samy |
 
 ## PROJEKTLEITUNG
-
 | **Position** | **Name** |
 | :--- | :--- |
 | Projektleiter | MeisterStefan |
 | Stellvertretender Projektleiter | _Frei_ |
 
 ## HIGHTEAM
+| **Position** | **Name** |         | **Position** | **Name** |
+| Highteam | _Frei_ |               | Developer | Azu |
+| Highteam | _Frei_ |               | Developer | Waschbär |
 
-| **Developer** | **High-Team** | **Management** |
-| :--- | :--- | :--- |
-| Asu, Rashbeer | _Frei_ | _Frei_ |
 
-## High-Team
+
+| Highteam | _Frei_ |
+
+| Developer | Azu |
+| Developer | Waschbär |
+
+| **Position** | **Name** |
+| Highteam | _Frei_ |
+| Highteam | _Frei_ |
+
+| **Position** | **Name** |
+| Management | _Frei_ |
+| Management | _Frei_ |
+
+
+
+
+## LEITUNG
 
 | **Bereich** | **Leitung** | **Stellvertretende Leitung** | **Unterbereiche** |
 | :--- | :--- | :--- | :--- |
