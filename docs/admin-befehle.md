@@ -1,3 +1,7 @@
 # Admin-Befehle
 
-Die für das Team freigegebenen Administrationsbefehle werden hier dokumentiert.
+Diese Übersicht dokumentiert ausschließlich freigegebene Administrationsbefehle.
+
+| **Befehl** | **Berechtigung** | **Beschreibung** | **Quelle** |
+| :--- | :--- | :--- | :--- |
+| _Noch nicht eingetragen_ | – | – | – |
