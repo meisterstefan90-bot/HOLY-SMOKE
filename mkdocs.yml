@@ -114,9 +114,8 @@ nav:
               - mst_progressbar: scripts/mst_progressbar.md
               - mst_utils: scripts/mst_utils.md
               - mst_props: scripts/mst_props.md
-          - Creator:
-              - mst_doorlocks: scripts/mst_doorlocks.md
-              - mst_jobmenu: scripts/mst_jobmenu.md
+      - mst_doorlocks: scripts/mst_doorlocks.md
+      - mst_jobmenu: scripts/mst_jobmenu.md
           - Logging & Statistiken:
               - mst_loadingscreen: scripts/mst_loadingscreen.md
               - mst_combatlog: scripts/mst_combatlog.md
